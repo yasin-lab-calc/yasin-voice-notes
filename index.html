@@ -5,10 +5,11 @@
 <title>مذكرة ياسين الصوتية</title>
 <style>
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
-html,body{height:100%}
+html,body{height:100%;position:fixed;inset:0;width:100%;overflow:hidden}body{height:100dvh}
 body{font-family:-apple-system,'Noto Kufi Arabic','Geeza Pro',sans-serif;background:#e8f1fb;color:#0f2a4a;display:flex;flex-direction:column;overflow:hidden}
-header{background:linear-gradient(135deg,#1e5aa8,#3b8be0);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 20px 16px;border-radius:0 0 24px 24px;flex:none}
+header{background:linear-gradient(135deg,#1e5aa8,#3b8be0);color:#fff;padding:calc(env(safe-area-inset-top) + 18px) 20px 16px;border-radius:0 0 24px 24px;flex:none}
 header h1{font-size:20px}header p{font-size:12px;opacity:.85;margin-top:4px}
+body .dict{display:flex;align-items:center;gap:8px;background:#dcebfb;color:#1e5aa8;border-radius:12px;padding:8px 12px;font-size:13px;font-weight:700}.dict .di{display:inline-flex;width:20px;height:20px}.dict .di svg{width:20px;height:20px}.dict.flash{background:#1e5aa8;color:#fff}
 main{flex:1;overflow-y:auto;padding:4px 0 110px}
 .card{background:#fff;border-radius:16px;padding:14px;margin:10px 16px;box-shadow:0 2px 8px #1e5aa822}
 .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -180,7 +181,7 @@ async function recScreen(){
   chrome(null,'بسجّل...','دوس تاني عشان تخلّص');
   const ok=await startRec();if(!ok){location.hash='#home';return}
   $('#app').innerHTML='<button class="mic" id="stopbtn" style="background:radial-gradient(#ff7a7a,#c91f1f)">'+ICON.stop+'</button><p id="clock" dir="ltr" style="text-align:center;font-size:28px;font-weight:700">٠٠:٠٠</p><div class="wave" id="wave">'+'<i></i>'.repeat(28)+'</div>'+
-  '<div class="card"><div class="small">اكتب أو اتكلم بميكروفون الكيبورد (الإملاء) هنا، وتقدر تعدّل بعدين</div><textarea id="livetxt" placeholder="دوس على الميكروفون اللي على الكيبورد وتكلم..." style="margin-top:8px"></textarea></div>'+
+  '<div class="card"><div class="dict" ><span class="di">'+ICON.mic+'</span><span>اضغط ميكروفون الكيبورد واتكلم</span></div><div class="small" style="margin-top:6px">وتقدر تعدّل بعدين</div><textarea id="livetxt" placeholder="دوس على الميكروفون اللي على الكيبورد وتكلم..." style="margin-top:8px"></textarea></div>'+
   '<div style="margin:0 16px"><button class="btn o" id="cancel">إلغاء التسجيل</button></div>';
   $('#livetxt').oninput=e=>e.target.dataset.edited='1';
   R.timer=setInterval(()=>{const s=Math.floor((Date.now()-R.start)/1000);$('#clock').textContent=num(pad(Math.floor(s/60))+':'+pad(s%60));
@@ -193,7 +194,7 @@ async function reviewScreen(){
   chrome(null,e?'تعديل الملاحظة':'راجع الملاحظة',dualLine(e?e.ts:Date.now()));
   const guess=classify(text);let cat=e?e.cat:guess.cat;let due=e?e.due:guess.due;
   const dtv=t=>{if(!t)return'';const d=new Date(t);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+'T'+pad(d.getHours())+':'+pad(d.getMinutes())};
-  $('#app').innerHTML='<div class="card"><div class="small">النص (تقدر تكتبه أو تعدله، أو دوس ميكروفون الكيبورد وتكلم)</div><textarea id="txt" style="margin-top:8px">'+esc(text)+'</textarea>'+
+  $('#app').innerHTML='<div class="card"><div class="dict" id="dict"><span class="di">'+ICON.mic+'</span><span>اضغط ميكروفون الكيبورد واتكلم</span></div><div class="small" style="margin-top:6px">النص (تقدر تكتبه أو تعدله)</div><textarea id="txt" style="margin-top:8px">'+esc(text)+'</textarea>'+
   (blob?'<div class="small" style="margin-top:8px">التسجيل الصوتي محفوظ ('+bytes(blob.size)+')</div><audio controls id="pl"></audio>':'')+'</div>'+
   '<div class="card"><div class="small">التصنيف التلقائي</div><div class="chips" id="chips" style="margin-top:8px">'+Object.keys(CAT).map(c=>'<button class="chip '+(c===cat?'a':'')+'" data-c="'+c+'">'+CAT[c]+(c===cat?' ✓':'')+'</button>').join('')+'</div><div class="small" id="hint" style="margin-top:8px"></div>'+
   '<div style="margin-top:10px"><div class="small">وقت وتاريخ الملاحظة (تقدر تغيره)</div><input type="datetime-local" id="tsin" value="'+dtv(e?e.ts:Date.now())+'" style="margin-top:6px"></div><div id="duebox" style="margin-top:10px;display:none"><div class="small">ميعاد المهمة (راجعه)</div><input type="datetime-local" id="due" value="'+dtv(due)+'" style="margin-top:6px"></div>'+
@@ -207,7 +208,7 @@ async function reviewScreen(){
   $('#txt').oninput=()=>{const g=classify($('#txt').value);cat=g.cat;if(g.due&&!$('#due').value)$('#due').value=dtv(g.due);if(g.amount!=null)$('#amt').value=g.amount;upd()};
   $('#due').onchange=upd;upd();
   $('#save').onclick=async()=>{
-    const t=$('#txt').value.trim();if(!t){toast('اكتب نص الملاحظة الأول');return}
+    const t=$('#txt').value.trim();if(!t){toast('اكتب نص الملاحظة الأول');const d=$('#dict');if(d){d.classList.add('flash');d.scrollIntoView({block:'center'})}$('#txt').focus();return}
     const dv=$('#due').value;const n=e||{id:'n'+Date.now()+Math.random().toString(36).slice(2,6),ts:Date.now(),dur:ctx.dur||0,audio:blob,done:false};
     const tv=$('#tsin').value;if(tv)n.ts=new Date(tv).getTime();Object.assign(n,{text:t,cat,amount:cat==='expense'&&$('#amt').value!==''?+$('#amt').value:null,due:cat==='task'&&dv?new Date(dv).getTime():null});
     if(cfg.autoDelete&&n.audio&&!e){n.audio=null;n.audioDeleted=true}
@@ -256,7 +257,7 @@ async function setScreen(){
   chrome('set','الإعدادات','المساحة والصوت');
   $('#app').innerHTML='<div class="card"><div class="row"><b>المساحة المستخدمة</b><span>'+bytes(ab+tb)+'</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><div class="small">النصوص: '+bytes(tb)+' · الصوت: '+bytes(ab)+' · '+num(list.length)+' ملاحظة'+est+'</div></div>'+
   '<div class="card"><div class="row"><div><b>احذف الصوت تلقائيًا بعد ما يتحول لنص</b><div class="small" style="margin-top:4px">التسجيل الصوتي بس هو اللي يتمسح، النص والمصاريف محفوظين دائمًا</div></div><button class="sw '+(cfg.autoDelete?'on':'')+'" id="swad"></button></div></div>'+
-  '<div class="card"><b>جودة الصوت</b><div class="small" style="margin:4px 0 8px">كل ما قلت الجودة قل الحجم</div><div class="chips">'+[['low','أقل جودة مقبولة'],['mid','متوسطة'],['high','عالية']].map(q=>'<button class="chip '+(cfg.quality===q[0]?'a':'')+'" data-q="'+q[0]+'">'+q[1]+(cfg.quality===q[0]?' ✓':'')+'</button>').join('')+'</div><div class="small" style="margin-top:8px">حوالي '+num((BR[cfg.quality]/8*60/1048576).toFixed(2))+' ميجا للدقيقة</div></div>'+
+  '<div class="card"><b>جودة الصوت</b><div class="small" style="margin:4px 0 8px">كل ما قلت الجودة قل الحجم</div><div class="chips">'+[['low','أقل جودة مقبولة'],['mid','متوسطة'],['high','عالية']].map(q=>'<button class="chip '+(cfg.quality===q[0]?'a':'')+'" data-q="'+q[0]+'">'+q[1]+(cfg.quality===q[0]?' ✓':'')+'</button>').join('')+'</div><div class="small" style="margin-top:8px">حوالي ٠٫٣ لـ ٠٫٤ ميجا للدقيقة على الآيفون (الآيفون بيتجاهل الجودة المطلوبة)</div></div>'+
   '<div class="card"><div class="row"><div><b>التذكير المسبق للمهام</b><div class="small" style="margin-top:4px">أول تنبيه قبل الميعاد بـ</div></div><select id="lead" style="width:auto">'+[5,10,15,30,60].map(v=>'<option value="'+v+'"'+(cfg.lead===v?' selected':'')+'>'+num(v)+' دقيقة</option>').join('')+'</select></div><div class="small" style="margin-top:8px">بعده: عند الميعاد، وبعد ١٠ و٢٠ و٣٠ دقيقة (تنبيهات تقويم الآيفون).</div></div>'+
   '<div class="card"><b>مسح الصوت القديم</b><div class="small" style="margin:4px 0 8px">يمسح التسجيلات الأقدم من ٣٠ يوم فقط. النص والمصاريف لا تتمسح أبدًا</div><button class="btn d s" id="purge">امسح الصوت الأقدم من ٣٠ يوم</button></div>'+
   '<div style="margin:0 16px"><button class="btn" id="godata">إدارة البيانات (تصدير / مسح / استرجاع)</button><button class="btn o" id="goexp">تصدير ونسخة احتياطية</button><button class="btn o" id="rst">رجّع الإعدادات للافتراضي</button></div>';
