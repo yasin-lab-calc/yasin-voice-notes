@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#1e5aa8"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="مذكرة ياسين"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>مذكرة ياسين الصوتية</title>
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{font-family:-apple-system,'Noto Kufi Arabic','Geeza Pro',sans-serif;background:#e8f1fb;color:#0f2a4a;display:flex;flex-direction:column;overflow:hidden}
+header{background:linear-gradient(135deg,#1e5aa8,#3b8be0);color:#fff;padding:calc(env(safe-area-inset-top) + 26px) 20px 16px;border-radius:0 0 24px 24px;flex:none}
+header h1{font-size:20px}header p{font-size:12px;opacity:.85;margin-top:4px}
+main{flex:1;overflow-y:auto;padding:4px 0 110px}
+.card{background:#fff;border-radius:16px;padding:14px;margin:10px 16px;box-shadow:0 2px 8px #1e5aa822}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.small{font-size:12px;color:#5f7da1}
+.tag{display:inline-block;font-size:11px;padding:3px 11px;border-radius:20px;color:#fff;white-space:nowrap}
+.c-expense{background:#e0892b}.c-task{background:#7a54d6}.c-note{background:#2f7fc9}
+.btn{background:#1e5aa8;color:#fff;border:0;border-radius:12px;padding:12px;text-align:center;font:inherit;font-size:14px;width:100%;margin:5px 0;display:block}
+.btn.o{background:#fff;color:#1e5aa8;border:1.5px solid #1e5aa8}.btn.d{background:#fff;color:#c0392b;border:1.5px solid #c0392b}
+.btn.s{padding:8px;font-size:13px;margin:0}
+.mic{width:132px;height:132px;border-radius:50%;border:0;background:radial-gradient(#ff5a5a,#d62d2d);margin:28px auto 10px;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 0 0 14px #ff5a5a33,0 0 0 30px #ff5a5a18}
+.mic svg{width:58px;height:58px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:8px 0 calc(env(safe-area-inset-bottom) + 8px);font-size:11px;border-top:1px solid #d5e3f3}
+nav a{flex:1;text-align:center;color:#6b86a8;text-decoration:none}nav a.a{color:#1e5aa8;font-weight:700}
+nav svg{width:24px;height:24px;display:block;margin:0 auto 2px}
+textarea,input,select{font:inherit;font-size:15px;width:100%;border:1.5px dashed #9bbbe0;border-radius:10px;padding:8px;color:#0f2a4a;background:#fff}
+textarea{min-height:110px;line-height:1.8}
+.tabs{display:flex;gap:6px;margin:12px 16px 0;overflow-x:auto}.tabs a{padding:6px 14px;border-radius:20px;background:#fff;font-size:12px;color:#0f2a4a;text-decoration:none;white-space:nowrap}.tabs a.a{background:#1e5aa8;color:#fff}
+.wave{height:34px;display:flex;align-items:center;justify-content:center;gap:3px}.wave i{width:4px;background:#3b8be0;border-radius:2px;height:6px;transition:height .1s}
+.sw{width:50px;height:28px;border-radius:20px;background:#c9d9ec;position:relative;flex:none;border:0}.sw:after{content:'';position:absolute;top:3px;right:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.2s}.sw.on{background:#1e5aa8}.sw.on:after{right:25px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:6px 12px;border-radius:20px;background:#dbe8f7;font-size:12px;border:0;font-family:inherit;color:#0f2a4a}.chip.a{background:#1e5aa8;color:#fff}
+.bar{height:10px;background:#dbe8f7;border-radius:6px;margin:10px 0}.bar i{display:block;height:10px;background:#3b8be0;border-radius:6px;min-width:4px}
+.sum{background:#1e5aa8;color:#fff}
+.msg{position:fixed;top:12px;left:16px;right:16px;background:#0f2a4a;color:#fff;border-radius:12px;padding:10px 14px;font-size:13px;z-index:9}
+audio{width:100%;height:34px;margin-top:8px}
+@media print{header,nav,.noprint{display:none!important}body{display:block;overflow:visible;background:#fff}main{overflow:visible}.card{box-shadow:none;border:1px solid #ccc;break-inside:avoid}}
+</style></head><body>
+<header id="hd"></header><main id="app"></main>
+<nav id="nav"></nav><div id="msg" class="msg" style="display:none"></div>
+<script>
+'use strict';
+const $=s=>document.querySelector(s);
+const ICON={
+mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg>',
+stop:'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
+day:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+task:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>',
+set:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1.2l2-1.5-2-3.4-2.3 1a7 7 0 0 0-2-1.2L14 3h-4l-.6 2.7a7 7 0 0 0-2 1.2l-2.3-1-2 3.4 2 1.5a7 7 0 0 0 0 2.4l-2 1.5 2 3.4 2.3-1a7 7 0 0 0 2 1.2L10 21h4l.6-2.7a7 7 0 0 0 2-1.2l2.3 1 2-3.4-2-1.5c.1-.4.1-.8.1-1.2z"/></svg>',
+play:'▶'};
+const CAT={expense:'مصاريف',task:'مهام',note:'ملاحظات'};
+/* ---------- storage (IndexedDB) ---------- */
+let DB;
+const open=()=>new Promise((res,rej)=>{const r=indexedDB.open('yasin-voice',1);r.onupgradeneeded=()=>{r.result.createObjectStore('notes',{keyPath:'id'})};r.onsuccess=()=>{DB=r.result;res()};r.onerror=()=>rej(r.error)});
+const tx=(m)=>DB.transaction('notes',m).objectStore('notes');
+const pr=r=>new Promise((res,rej)=>{r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
+const allNotes=async()=>(await pr(tx('readonly').getAll())).sort((a,b)=>b.ts-a.ts);
+const putNote=n=>pr(tx('readwrite').put(n));
+const delNote=id=>pr(tx('readwrite').delete(id));
+const S=JSON.parse(localStorage.getItem('yv-settings')||'{}');
+const cfg=Object.assign({autoDelete:false,quality:'low',lead:15},S);
+const saveCfg=()=>localStorage.setItem('yv-settings',JSON.stringify(cfg));
+const BR={low:12000,mid:24000,high:48000};
+/* ---------- helpers ---------- */
+const AR='٠١٢٣٤٥٦٧٨٩';
+const num=n=>String(n).replace(/\d/g,d=>AR[d]);
+const fromAr=s=>s.replace(/[٠-٩]/g,d=>AR.indexOf(d));
+const TZ='Africa/Cairo';
+const F=(loc,o)=>new Intl.DateTimeFormat(loc,Object.assign({timeZone:TZ},o));
+const fG=F('ar-EG-u-ca-gregory-nu-arab',{day:'numeric',month:'long',year:'numeric'});
+const fH=F('ar-SA-u-ca-islamic-umalqura-nu-arab',{day:'numeric',month:'long',year:'numeric'});
+const fW=F('ar-EG-u-ca-gregory',{weekday:'long'});
+const fT=F('ar-EG-u-ca-gregory-nu-arab',{hour:'numeric',minute:'2-digit',hour12:true});
+const dual=t=>({wd:fW.format(t),time:fT.format(t),g:fG.format(t)+' م',h:fH.format(t)});
+const dualLine=t=>{const d=dual(t);return d.wd+' · '+d.time+' · '+d.g+' · '+d.h};
+const dualHTML=t=>{const d=dual(t);return '<div class="small" style="line-height:1.7"><b style="color:#0f2a4a">'+d.wd+' · '+d.time+'</b><br>'+d.g+'<br>'+d.h+'</div>'};
+const fmtTime=t=>new Date(t).toLocaleTimeString('ar-EG',{hour:'numeric',minute:'2-digit'});
+const fmtDay=t=>fW.format(t)+' '+fG.format(t)+' م';
+const dayKey=t=>{const d=new Date(t);return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const toast=m=>{const e=$('#msg');e.textContent=m;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',3500)};
+const bytes=b=>b<1048576?num((b/1024).toFixed(0))+' ك.ب':num((b/1048576).toFixed(1))+' ميجا';
+/* ---------- classifier + time parser ---------- */
+function classify(text){
+  const t=fromAr(text);
+  const exp=/(صرفت|دفعت|اشتريت|شريت|جنيه|جنية|ج\b|مصروف|مصاريف|ثمن|فاتورة|حسبت|سددت|بنزين)/;
+  const task=/(لازم|عندي|افتكر|فكرني|أرد|ارد|اتصل|أكلم|اكلم|موعد|ميعاد|محتاج|هروح|مطلوب|الساعة|بكرة|بكره)/;
+  let cat='note';
+  if(exp.test(t)&&/\d/.test(t)&&!/^\s*(لازم|عندي)/.test(t))cat='expense';
+  else if(task.test(t))cat='task';
+  else if(exp.test(t))cat='expense';
+  let amount=null;
+  if(cat==='expense'){const m=t.match(/(\d+(?:[.,٫]\d+)?)\s*(جنيه|جنية|ج|EGP)?/);if(m)amount=parseFloat(m[1].replace(',','.').replace('٫','.'))}
+  return {cat,amount,due:cat==='task'?parseDue(text):null};
+}
+function parseDue(text,now=new Date()){
+  const t=fromAr(text);
+  const m=t.match(/الساع[ةه]\s*(\d{1,2})(?:[:.](\d{2}))?(?:\s*(ونص|ونصف|وربع))?/);
+  if(!m)return null;
+  let h=+m[1],min=m[2]?+m[2]:0;
+  if(m[3]==='وربع')min=15;else if(m[3])min=30;
+  const pm=/(مساء|مساءا|عصر|عصرا|بليل|المغرب|العشا|م\b)/.test(t),am=/(صباح|الصبح|فجر|ص\b)/.test(t),noon=/ظهر/.test(t);
+  if(pm&&h<12)h+=12;else if(am&&h===12)h=0;else if(noon&&h<6)h+=12;
+  else if(!pm&&!am&&!noon&&h>=1&&h<=6)h+=12;
+  const d=new Date(now);d.setHours(h,min,0,0);
+  if(/بكر[ةه]|غدا/.test(t))d.setDate(d.getDate()+1);
+  else if(/بعد بكر[ةه]/.test(t))d.setDate(d.getDate()+2);
+  else if(d<=now)d.setDate(d.getDate()+1);
+  return d.getTime();
+}
+/* ---------- ICS ---------- */
+const pad=n=>String(n).padStart(2,'0');
+const icsDate=t=>{const d=new Date(t);return d.getUTCFullYear()+pad(d.getUTCMonth()+1)+pad(d.getUTCDate())+'T'+pad(d.getUTCHours())+pad(d.getUTCMinutes())+'00Z'};
+const icsEsc=s=>s.replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n');
+function makeICS(n,lead){
+  const alarms=[['-PT'+lead+'M','تذكير مسبق: '],['PT0S','دلوقتي: '],['PT10M','لسه ما رحتش؟ جهّز: '],['PT20M','لسه ما رحتش؟ جهّز: '],['PT30M','لسه ما رحتش؟ جهّز: ']];
+  const title=n.text.split('\n')[0].slice(0,80);
+  let s='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Yasin Voice Notes//AR\r\nBEGIN:VEVENT\r\nUID:'+n.id+'@yasin-voice\r\nDTSTAMP:'+icsDate(Date.now())+'\r\nDTSTART:'+icsDate(n.due)+'\r\nDTEND:'+icsDate(n.due+15*60000)+'\r\nSUMMARY:'+icsEsc(title)+'\r\nDESCRIPTION:'+icsEsc(n.text)+'\r\n';
+  for(const [tr,pre] of alarms){
+    s+='BEGIN:VALARM\r\nACTION:DISPLAY\r\nDESCRIPTION:'+icsEsc(pre+title)+'\r\nTRIGGER'+(tr.startsWith('-')||tr==='PT0S'?'':';RELATED=START')+':'+tr+'\r\nEND:VALARM\r\n';
+  }
+  return s+'END:VEVENT\r\nEND:VCALENDAR\r\n';
+}
+async function shareFile(name,type,data){
+  const blob=new Blob([data],{type});const file=new File([blob],name,{type});
+  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:name});return}}catch(e){if(e.name==='AbortError')return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000);
+}
+/* ---------- recorder ---------- */
+const R={rec:null,chunks:[],stream:null,start:0,timer:null,an:null,blob:null,sr:null,live:''};
+function pickMime(){for(const m of ['audio/webm;codecs=opus','audio/mp4','audio/webm','audio/ogg;codecs=opus'])if(window.MediaRecorder&&MediaRecorder.isTypeSupported(m))return m;return ''}
+async function startRec(){
+  try{R.stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true}})}
+  catch(e){toast('مفيش إذن للميكروفون. فعّله من إعدادات الآيفون ثم Safari.');return false}
+  R.chunks=[];const mime=pickMime();
+  R.rec=new MediaRecorder(R.stream,Object.assign({audioBitsPerSecond:BR[cfg.quality]},mime?{mimeType:mime}:{}));
+  R.rec.ondataavailable=e=>e.data.size&&R.chunks.push(e.data);
+  R.rec.start(1000);R.start=Date.now();
+  try{const ac=new (window.AudioContext||window.webkitAudioContext)();const src=ac.createMediaStreamSource(R.stream);R.an=ac.createAnalyser();R.an.fftSize=64;src.connect(R.an);R.ac=ac}catch(e){}
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  R.live='';if(SR&&!navigator.standalone){try{R.sr=new SR();R.sr.lang='ar-EG';R.sr.continuous=true;R.sr.interimResults=true;
+    R.sr.onresult=e=>{let s='';for(const r of e.results)s+=r[0].transcript+' ';R.live=s.trim();const ta=$('#livetxt');if(ta&&!ta.dataset.edited)ta.value=R.live};R.sr.onerror=()=>{};R.sr.start()}catch(e){R.sr=null}}
+  return true;
+}
+function stopRec(){return new Promise(res=>{
+  clearInterval(R.timer);try{R.sr&&R.sr.stop()}catch(e){}
+  R.rec.onstop=()=>{R.stream.getTracks().forEach(t=>t.stop());try{R.ac&&R.ac.close()}catch(e){}
+    R.blob=new Blob(R.chunks,{type:R.rec.mimeType||'audio/mp4'});res(R.blob)};
+  R.rec.stop();
+})}
+/* ---------- screens ---------- */
+let route='home',ctx={};
+const NAV=[['home','mic','تسجيل'],['day','day','اليوم'],['tasks','task','المهام'],['set','set','إعدادات']];
+function chrome(active,title,sub){
+  $('#hd').innerHTML='<h1>'+title+'</h1><p>'+sub+'</p>';
+  $('#nav').style.display=active?'flex':'none';
+  $('#nav').innerHTML=NAV.map(n=>'<a href="#'+n[0]+'" class="'+(n[0]===active?'a':'')+'">'+ICON[n[1]]+n[2]+'</a>').join('');
+}
+function noteCard(n,opts={}){
+  const label=CAT[n.cat]+(n.cat==='expense'&&n.amount!=null?' · '+num(n.amount)+' ج':'');
+  return '<div class="card"><div class="row" style="align-items:flex-start">'+dualHTML(n.ts)+'<span class="tag c-'+n.cat+'">'+label+'</span></div>'+
+  '<div style="margin-top:6px;font-size:14px;line-height:1.8">'+esc(n.text)+'</div>'+
+  (n.audio?'<div class="small" style="margin-top:6px">تسجيل صوتي ('+bytes(n.audio.size)+')</div><audio controls preload="none" data-id="'+n.id+'"></audio>':'')+
+  '<div class="small" style="margin-top:6px">ما بيتمسحش تلقائيًا أبدًا. أنت بس اللي بتمسح.</div><div class="row" style="margin-top:8px"><button class="btn o s" style="width:auto;padding:6px 14px" data-edit="'+n.id+'">تعديل</button><button class="btn d s" style="width:auto;padding:6px 14px" data-del="'+n.id+'">مسح نهائي</button></div></div>';
+}
+function wireNotes(list){
+  document.querySelectorAll('audio[data-id]').forEach(a=>{const n=list.find(x=>x.id===a.dataset.id);if(n&&n.audio)a.src=URL.createObjectURL(n.audio)});
+  document.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{if(confirm('تمسح الملاحظة دي نهائيًا؟ مفيش رجوع.')){await delNote(b.dataset.del);toast('اتمسحت');render()}});
+  document.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>{ctx.editing=list.find(x=>x.id===b.dataset.edit);location.hash='#review'});
+}
+async function homeScreen(){
+  const list=await allNotes();const k=dayKey(Date.now());const today=list.filter(n=>dayKey(n.ts)===k);
+  chrome('home','مذكرة ياسين الصوتية',dualLine(Date.now()));
+  const last=list[0];
+  $('#app').innerHTML='<button class="mic" id="micbtn" aria-label="تسجيل">'+ICON.mic+'</button><p style="text-align:center;font-weight:700">دوس واتكلم</p><p class="small" style="text-align:center;margin-top:4px">الكلام بيتحول لنص على موبايلك</p>'+
+  (last?'<div class="card"><div class="small">آخر ملاحظة · '+fmtTime(last.ts)+'</div><div style="margin-top:6px;font-size:14px">'+esc(last.text)+'</div><div class="row" style="margin-top:8px"><span class="tag c-'+last.cat+'">'+CAT[last.cat]+'</span></div></div>':'<div class="card small" style="text-align:center">لسه مفيش ملاحظات. دوس على الزرار الأحمر.</div>')+
+  '<div class="card"><div class="row" style="text-align:center">'+['expense','task','note'].map(c=>'<div style="flex:1"><b style="font-size:22px">'+num(today.filter(n=>n.cat===c).length)+'</b><div class="small">'+CAT[c]+' النهاردة</div></div>').join('')+'</div></div>';
+  $('#micbtn').onclick=()=>{location.hash='#rec'};
+}
+async function recScreen(){
+  chrome(null,'بسجّل...','دوس تاني عشان تخلّص');
+  const ok=await startRec();if(!ok){location.hash='#home';return}
+  $('#app').innerHTML='<button class="mic" id="stopbtn" style="background:radial-gradient(#ff7a7a,#c91f1f)">'+ICON.stop+'</button><p id="clock" dir="ltr" style="text-align:center;font-size:28px;font-weight:700">٠٠:٠٠</p><div class="wave" id="wave">'+'<i></i>'.repeat(28)+'</div>'+
+  '<div class="card"><div class="small">اكتب أو اتكلم بميكروفون الكيبورد (الإملاء) هنا، وتقدر تعدّل بعدين</div><textarea id="livetxt" placeholder="دوس على الميكروفون اللي على الكيبورد وتكلم..." style="margin-top:8px"></textarea></div>'+
+  '<div style="margin:0 16px"><button class="btn o" id="cancel">إلغاء التسجيل</button></div>';
+  $('#livetxt').oninput=e=>e.target.dataset.edited='1';
+  R.timer=setInterval(()=>{const s=Math.floor((Date.now()-R.start)/1000);$('#clock').textContent=num(pad(Math.floor(s/60))+':'+pad(s%60));
+    if(R.an){const d=new Uint8Array(R.an.frequencyBinCount);R.an.getByteFrequencyData(d);document.querySelectorAll('#wave i').forEach((b,i)=>b.style.height=(6+(d[i%d.length]/255)*28)+'px')}},120);
+  $('#stopbtn').onclick=async()=>{ctx.text=$('#livetxt').value;ctx.blob=await stopRec();ctx.dur=Math.round((Date.now()-R.start)/1000);ctx.editing=null;location.hash='#review'};
+  $('#cancel').onclick=async()=>{await stopRec();location.hash='#home'};
+}
+async function reviewScreen(){
+  const e=ctx.editing;const text=e?e.text:(ctx.text||'');const blob=e?e.audio:ctx.blob;
+  chrome(null,e?'تعديل الملاحظة':'راجع الملاحظة',dualLine(e?e.ts:Date.now()));
+  const guess=classify(text);let cat=e?e.cat:guess.cat;let due=e?e.due:guess.due;
+  const dtv=t=>{if(!t)return'';const d=new Date(t);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+'T'+pad(d.getHours())+':'+pad(d.getMinutes())};
+  $('#app').innerHTML='<div class="card"><div class="small">النص (تقدر تكتبه أو تعدله، أو دوس ميكروفون الكيبورد وتكلم)</div><textarea id="txt" style="margin-top:8px">'+esc(text)+'</textarea>'+
+  (blob?'<div class="small" style="margin-top:8px">التسجيل الصوتي محفوظ ('+bytes(blob.size)+')</div><audio controls id="pl"></audio>':'')+'</div>'+
+  '<div class="card"><div class="small">التصنيف التلقائي</div><div class="chips" id="chips" style="margin-top:8px">'+Object.keys(CAT).map(c=>'<button class="chip '+(c===cat?'a':'')+'" data-c="'+c+'">'+CAT[c]+(c===cat?' ✓':'')+'</button>').join('')+'</div><div class="small" id="hint" style="margin-top:8px"></div>'+
+  '<div style="margin-top:10px"><div class="small">وقت وتاريخ الملاحظة (تقدر تغيره)</div><input type="datetime-local" id="tsin" value="'+dtv(e?e.ts:Date.now())+'" style="margin-top:6px"></div><div id="duebox" style="margin-top:10px;display:none"><div class="small">ميعاد المهمة (راجعه)</div><input type="datetime-local" id="due" value="'+dtv(due)+'" style="margin-top:6px"></div>'+
+  '<div id="amtbox" style="margin-top:10px;display:none"><div class="small">المبلغ بالجنيه</div><input type="number" id="amt" inputmode="decimal" value="'+(e?(e.amount??''):(guess.amount??''))+'" style="margin-top:6px"></div></div>'+
+  '<div style="margin:0 16px"><button class="btn" id="save">حفظ</button><button class="btn o" id="discard">'+(e?'رجوع':'مسح')+'</button></div>';
+  if(blob)$('#pl').src=URL.createObjectURL(blob);
+  const upd=()=>{document.querySelectorAll('#chips .chip').forEach(b=>{const on=b.dataset.c===cat;b.classList.toggle('a',on);b.textContent=CAT[b.dataset.c]+(on?' ✓':'')});
+    $('#duebox').style.display=cat==='task'?'block':'none';$('#amtbox').style.display=cat==='expense'?'block':'none';
+    $('#hint').textContent=cat==='task'&&!$('#due').value?'مالقيتش وقت في الكلام. حدد ميعاد لو عايز تذكير، أو سيبه فاضي.':'اتصنفت أوتوماتيك حسب الكلام. غيّرها لو غلط.'};
+  document.querySelectorAll('#chips .chip').forEach(b=>b.onclick=()=>{cat=b.dataset.c;upd()});
+  $('#txt').oninput=()=>{const g=classify($('#txt').value);cat=g.cat;if(g.due&&!$('#due').value)$('#due').value=dtv(g.due);if(g.amount!=null)$('#amt').value=g.amount;upd()};
+  $('#due').onchange=upd;upd();
+  $('#save').onclick=async()=>{
+    const t=$('#txt').value.trim();if(!t){toast('اكتب نص الملاحظة الأول');return}
+    const dv=$('#due').value;const n=e||{id:'n'+Date.now()+Math.random().toString(36).slice(2,6),ts:Date.now(),dur:ctx.dur||0,audio:blob,done:false};
+    const tv=$('#tsin').value;if(tv)n.ts=new Date(tv).getTime();Object.assign(n,{text:t,cat,amount:cat==='expense'&&$('#amt').value!==''?+$('#amt').value:null,due:cat==='task'&&dv?new Date(dv).getTime():null});
+    if(cfg.autoDelete&&n.audio&&!e){n.audio=null;n.audioDeleted=true}
+    await putNote(n);ctx.editing=null;ctx.text='';ctx.blob=null;
+    if(cat==='task'&&n.due){toast('اتحفظت كمهمة. روح "المهام" وضيفها لتقويم الآيفون.');location.hash='#tasks'}else{toast('اتحفظت');location.hash='#day'}};
+  $('#discard').onclick=()=>{ctx.editing=null;ctx.text='';ctx.blob=null;location.hash=e?'#day':'#home'};
+}
+async function dayScreen(){
+  const list=await allNotes();ctx.dayKey=ctx.dayKey||dayKey(Date.now());ctx.filter=ctx.filter||'all';
+  const base=new Date();const days=[...new Set([dayKey(Date.now()),...list.map(n=>dayKey(n.ts))])];
+  const dn=list.filter(n=>dayKey(n.ts)===ctx.dayKey);const shown=dn.filter(n=>ctx.filter==='all'||n.cat===ctx.filter);
+  const total=dn.filter(n=>n.cat==='expense').reduce((s,n)=>s+(n.amount||0),0);
+  const [y,m,d]=ctx.dayKey.split('-').map(Number);
+  const dt=new Date(y,m-1,d,12).getTime();chrome('day','اليوم',fW.format(dt)+' · '+fG.format(dt)+' م · '+fH.format(dt)+' · '+num(dn.length)+' ملاحظة');
+  $('#app').innerHTML='<div class="tabs">'+[['all','الكل'],['expense','مصاريف'],['task','مهام'],['note','ملاحظات']].map(f=>'<a href="#day" data-f="'+f[0]+'" class="'+(ctx.filter===f[0]?'a':'')+'">'+f[1]+'</a>').join('')+'</div>'+
+  '<div class="card"><div class="small">اختار اليوم</div><select id="daysel" style="margin-top:6px">'+days.map(k=>{const [yy,mm,dd]=k.split('-').map(Number);const q=new Date(yy,mm-1,dd,12).getTime();return '<option value="'+k+'"'+(k===ctx.dayKey?' selected':'')+'>'+fW.format(q)+' '+fG.format(q)+' م · '+fH.format(q)+'</option>'}).join('')+'</select></div>'+
+  (shown.length?shown.map(n=>noteCard(n)).join(''):'<div class="card small" style="text-align:center">مفيش ملاحظات هنا.</div>')+
+  '<div class="card sum"><div class="row"><span>إجمالي مصاريف اليوم</span><b>'+num(total)+' ج</b></div></div>'+
+  '<div style="margin:0 16px"><button class="btn o" id="exp">تصدير اليوم (PDF / نص)</button></div>';
+  document.querySelectorAll('.tabs a').forEach(a=>a.onclick=ev=>{ev.preventDefault();ctx.filter=a.dataset.f;render()});
+  $('#daysel').onchange=e=>{ctx.dayKey=e.target.value;render()};
+  $('#exp').onclick=()=>{ctx.exportKey=ctx.dayKey;location.hash='#export'};
+  wireNotes(list);
+}
+async function tasksScreen(){
+  const list=(await allNotes()).filter(n=>n.cat==='task');ctx.tab=ctx.tab||'open';
+  const open=list.filter(n=>!n.done),done=list.filter(n=>n.done);const shown=ctx.tab==='open'?open:done;
+  chrome('tasks','المهام',num(open.length)+' لسه · '+num(done.length)+' اتعملت');
+  $('#app').innerHTML='<div class="tabs"><a href="#tasks" data-t="open" class="'+(ctx.tab==='open'?'a':'')+'">لسه</a><a href="#tasks" data-t="done" class="'+(ctx.tab==='done'?'a':'')+'">اتعملت</a></div>'+
+  (shown.length?shown.sort((a,b)=>(a.due||9e15)-(b.due||9e15)).map(n=>'<div class="card" style="'+(n.done?'opacity:.65':'border-right:5px solid #e0892b')+'"><div class="row"><b style="font-size:14px">'+esc(n.text.split('\n')[0])+'</b><span class="tag '+(n.done?'':'c-task')+'" style="'+(n.done?'background:#7a8aa0':'')+'">'+(n.done?'اتعملت ✓':'لسه')+'</span></div>'+
+   '<div class="small" style="margin-top:6px">'+(n.due?'الميعاد: '+dualLine(n.due):'من غير ميعاد')+'</div>'+
+   (n.due&&!n.done?'<div class="small" style="margin-top:4px">التذكير: قبلها بـ '+num(cfg.lead)+' دقيقة، وعند الميعاد، وبعده بـ ١٠ و٢٠ و٣٠ دقيقة (من تقويم الآيفون)</div>':'')+
+   (n.done?'<div class="small" style="margin-top:6px">لو ضفتها للتقويم، امسح الحدث من تقويم الآيفون عشان التنبيهات تقف.</div>':
+   '<div class="row" style="margin-top:10px;gap:8px"><button class="btn s" data-done="'+n.id+'" style="flex:1">تم ✓</button><button class="btn o s" data-snz="'+n.id+'" style="flex:1">أجّل ١٠ د</button></div>'+
+   (n.due?'<button class="btn o s" style="margin-top:8px" data-ics="'+n.id+'">أضف لتقويم الآيفون (تذكير)</button>':''))+'</div>').join(''):'<div class="card small" style="text-align:center">'+(ctx.tab==='open'?'مفيش مهام لسه.':'مفيش مهام اتعملت.')+'</div>')+
+  '<div class="card small">"تم" بتقفل المهمة هنا بس. التنبيهات اللي اتضافت لتقويم الآيفون بتفضل لحد ما تمسح الحدث من التقويم.</div>';
+  document.querySelectorAll('.tabs a').forEach(a=>a.onclick=ev=>{ev.preventDefault();ctx.tab=a.dataset.t;render()});
+  document.querySelectorAll('[data-done]').forEach(b=>b.onclick=async()=>{const n=list.find(x=>x.id===b.dataset.done);n.done=true;n.doneAt=Date.now();await putNote(n);toast('اتعملت ✓. لو ضفتها للتقويم امسح الحدث من هناك.');render()});
+  document.querySelectorAll('[data-snz]').forEach(b=>b.onclick=async()=>{const n=list.find(x=>x.id===b.dataset.snz);n.due=(n.due||Date.now())+10*60000;await putNote(n);toast('اتأجلت ١٠ دقايق. لو كانت في التقويم، أضفها تاني وامسح القديمة.');render()});
+  document.querySelectorAll('[data-ics]').forEach(b=>b.onclick=()=>{const n=list.find(x=>x.id===b.dataset.ics);shareFile('مهمة-'+n.id+'.ics','text/calendar',makeICS(n,cfg.lead))});
+}
+async function setScreen(){
+  const list=await allNotes();const ab=list.reduce((s,n)=>s+(n.audio?n.audio.size:0),0);const tb=new Blob(list.map(n=>n.text)).size;
+  let est='';try{const e=await navigator.storage.estimate();est=' · الجهاز: '+bytes(e.usage||0)}catch(e){}
+  const pct=Math.min(100,Math.max(1,(ab+tb)/(20*1048576)*100));
+  chrome('set','الإعدادات','المساحة والصوت');
+  $('#app').innerHTML='<div class="card"><div class="row"><b>المساحة المستخدمة</b><span>'+bytes(ab+tb)+'</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><div class="small">النصوص: '+bytes(tb)+' · الصوت: '+bytes(ab)+' · '+num(list.length)+' ملاحظة'+est+'</div></div>'+
+  '<div class="card"><div class="row"><div><b>احذف الصوت تلقائيًا بعد ما يتحول لنص</b><div class="small" style="margin-top:4px">التسجيل الصوتي بس هو اللي يتمسح، النص والمصاريف محفوظين دائمًا</div></div><button class="sw '+(cfg.autoDelete?'on':'')+'" id="swad"></button></div></div>'+
+  '<div class="card"><b>جودة الصوت</b><div class="small" style="margin:4px 0 8px">كل ما قلت الجودة قل الحجم</div><div class="chips">'+[['low','أقل جودة مقبولة'],['mid','متوسطة'],['high','عالية']].map(q=>'<button class="chip '+(cfg.quality===q[0]?'a':'')+'" data-q="'+q[0]+'">'+q[1]+(cfg.quality===q[0]?' ✓':'')+'</button>').join('')+'</div><div class="small" style="margin-top:8px">حوالي '+num((BR[cfg.quality]/8*60/1048576).toFixed(2))+' ميجا للدقيقة</div></div>'+
+  '<div class="card"><div class="row"><div><b>التذكير المسبق للمهام</b><div class="small" style="margin-top:4px">أول تنبيه قبل الميعاد بـ</div></div><select id="lead" style="width:auto">'+[5,10,15,30,60].map(v=>'<option value="'+v+'"'+(cfg.lead===v?' selected':'')+'>'+num(v)+' دقيقة</option>').join('')+'</select></div><div class="small" style="margin-top:8px">بعده: عند الميعاد، وبعد ١٠ و٢٠ و٣٠ دقيقة (تنبيهات تقويم الآيفون).</div></div>'+
+  '<div class="card"><b>مسح الصوت القديم</b><div class="small" style="margin:4px 0 8px">يمسح التسجيلات الأقدم من ٣٠ يوم فقط. النص والمصاريف لا تتمسح أبدًا</div><button class="btn d s" id="purge">امسح الصوت الأقدم من ٣٠ يوم</button></div>'+
+  '<div style="margin:0 16px"><button class="btn" id="godata">إدارة البيانات (تصدير / مسح / استرجاع)</button><button class="btn o" id="goexp">تصدير ونسخة احتياطية</button><button class="btn o" id="rst">رجّع الإعدادات للافتراضي</button></div>';
+  $('#godata').onclick=()=>{location.hash='#data'};
+  $('#rst').onclick=()=>{if(confirm('ترجّع كل الإعدادات للافتراضي؟ الملاحظات ما بتتأثرش.')){localStorage.removeItem('yv-settings');Object.assign(cfg,{autoDelete:false,quality:'low',lead:15});render()}};
+  $('#swad').onclick=()=>{cfg.autoDelete=!cfg.autoDelete;saveCfg();render()};
+  document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{cfg.quality=b.dataset.q;saveCfg();render()});
+  $('#lead').onchange=e=>{cfg.lead=+e.target.value;saveCfg();toast('اتحفظ');render()};
+  $('#purge').onclick=async()=>{const old=list.filter(n=>n.audio&&Date.now()-n.ts>30*864e5);if(!old.length){toast('مفيش صوت أقدم من ٣٠ يوم');return}
+    if(!confirm('هتمسح الصوت من '+num(old.length)+' ملاحظة (النص يفضل). متأكد؟'))return;for(const n of old){n.audio=null;n.audioDeleted=true;await putNote(n)}render()};
+  $('#goexp').onclick=()=>{ctx.exportKey=null;location.hash='#export'};
+}
+async function dataScreen(){
+  const list=await allNotes();const cnt=c=>list.filter(n=>n.cat===c).length;const ab=list.reduce((s,n)=>s+(n.audio?n.audio.size:0),0);const wa=list.filter(n=>n.audio).length;
+  chrome('set','إدارة البيانات','أنت المتحكم في كل حاجة');
+  $('#app').innerHTML='<div class="card"><div class="row"><b>كل بياناتك</b><span>'+num(list.length)+' ملاحظة</span></div><div class="small" style="margin-top:8px">مصاريف '+num(cnt('expense'))+' · مهام '+num(cnt('task'))+' · ملاحظات '+num(cnt('note'))+' · تسجيلات صوتية '+num(wa)+' ('+bytes(ab)+')</div><div class="small" style="margin-top:6px">كل شيء على موبايلك فقط. مفيش حذف تلقائي للنص أو المصاريف أبدًا.</div></div>'+
+  '<div class="card"><b>تصدير</b><div class="small" style="margin:4px 0 8px">خد كل بياناتك أو جزء منها</div><button class="btn s" id="dx">تصدير الكل (PDF / نص / نسخة احتياطية)</button></div>'+
+  '<div class="card"><b>استرجاع</b><div class="small" style="margin:4px 0 8px">من ملف نسخة احتياطية (بيضيف على الموجود)</div><button class="btn o s" id="dr">استرجاع من ملف</button></div>'+
+  '<div class="card"><b>مسح (نهائي، بتأكيد منك)</b><div class="small" style="margin:4px 0 8px">كل مسح بيطلب تأكيد، ومفيش رجوع بعده. يُنصح بنسخة احتياطية الأول.</div>'+
+  '<button class="btn d s" id="da">امسح كل التسجيلات الصوتية (النص يفضل)</button><div style="height:8px"></div>'+
+  '<button class="btn d s" id="dc1">امسح كل المصاريف</button><div style="height:8px"></div><button class="btn d s" id="dc2">امسح كل المهام</button><div style="height:8px"></div><button class="btn d s" id="dc3">امسح كل الملاحظات العامة</button><div style="height:8px"></div>'+
+  '<button class="btn d s" id="dall">امسح كل حاجة</button></div>';
+  $('#dx').onclick=()=>{ctx.exportKey=null;location.hash='#export'};
+  $('#dr').onclick=()=>{ctx.exportKey=null;location.hash='#export'};
+  $('#da').onclick=async()=>{if(!wa||!confirm('تمسح '+num(wa)+' تسجيل صوتي؟ النص يفضل.'))return;for(const n of list)if(n.audio){n.audio=null;n.audioDeleted=true;await putNote(n)}toast('اتمسحت التسجيلات');render()};
+  for(const [id,c,l] of [['dc1','expense','المصاريف'],['dc2','task','المهام'],['dc3','note','الملاحظات العامة']])
+    $('#'+id).onclick=async()=>{const k=cnt(c);if(!k||!confirm('تمسح '+num(k)+' من '+l+' نهائيًا؟'))return;for(const n of list)if(n.cat===c)await delNote(n.id);toast('اتمسحت');render()};
+  $('#dall').onclick=async()=>{if(!list.length)return;if(!confirm('هتمسح كل الملاحظات والمصاريف والمهام نهائيًا ('+num(list.length)+'). عملت نسخة احتياطية؟'))return;const w=prompt('اكتب كلمة "مسح" للتأكيد');if(w!=='مسح'){toast('اتلغى');return}for(const n of list)await delNote(n.id);toast('اتمسح كل شيء');render()};
+}
+async function exportScreen(){
+  const list=await allNotes();const days=[...new Set(list.map(n=>dayKey(n.ts)))];
+  chrome('set','تصدير','اختار اليوم والنوع');
+  const k=ctx.exportKey||'all';
+  $('#app').innerHTML='<div class="card"><div class="small">اليوم</div><select id="xd" style="margin-top:6px"><option value="all">كل الأيام</option>'+days.map(d=>{const [y,m,dd]=d.split('-').map(Number);return '<option value="'+d+'"'+(d===k?' selected':'')+'>'+fmtDay(new Date(y,m-1,dd).getTime())+'</option>'}).join('')+'</select></div>'+
+  '<div class="card"><div class="small">النوع</div><div class="chips" id="xc" style="margin-top:8px">'+[['all','الكل'],['expense','مصاريف'],['task','مهام'],['note','ملاحظات']].map(c=>'<button class="chip '+(c[0]==='all'?'a':'')+'" data-c="'+c[0]+'">'+c[1]+'</button>').join('')+'</div></div>'+
+  '<div style="margin:0 16px"><button class="btn" id="xpdf">تصدير PDF</button><button class="btn o" id="xtxt">تصدير نص</button><button class="btn o" id="xbk">نسخة احتياطية (نص + تسجيلات)</button><button class="btn o" id="xrs">استرجاع من نسخة احتياطية</button><input type="file" id="xf" accept=".json" style="display:none"></div><p class="small" style="margin:14px 20px">كل شيء محفوظ على موبايلك فقط. مفيش حاجة بتترفع على النت.</p>';
+  let c='all';document.querySelectorAll('#xc .chip').forEach(b=>b.onclick=()=>{c=b.dataset.c;document.querySelectorAll('#xc .chip').forEach(x=>x.classList.toggle('a',x===b))});
+  const pick=()=>{const d=$('#xd').value;return list.filter(n=>(d==='all'||dayKey(n.ts)===d)&&(c==='all'||n.cat===c)).sort((a,b)=>a.ts-b.ts)};
+  const asText=l=>l.map(n=>dualLine(n.ts)+' | '+CAT[n.cat]+(n.amount!=null?' ('+num(n.amount)+' ج)':'')+'\n'+n.text).join('\n\n');
+  $('#xtxt').onclick=()=>{const l=pick();if(!l.length){toast('مفيش حاجة تتصدّر');return}shareFile('مذكرة-ياسين.txt','text/plain;charset=utf-8','\ufeff'+asText(l))};
+  $('#xpdf').onclick=()=>{const l=pick();if(!l.length){toast('مفيش حاجة تتصدّر');return}
+    chrome(null,'مذكرة ياسين الصوتية','تصدير · '+num(l.length)+' ملاحظة');
+    $('#app').innerHTML='<div class="noprint" style="margin:10px 16px"><button class="btn" onclick="window.print()">اطبع / احفظ PDF</button><button class="btn o" onclick="render()">رجوع</button><p class="small">من قائمة المشاركة اختار "Save to Files" أو "Print" ثم احفظ كـ PDF.</p></div>'+l.map(n=>'<div class="card"><div class="row" style="align-items:flex-start">'+dualHTML(n.ts)+'<span style="display:none">'+'</span><span class="tag c-'+n.cat+'">'+CAT[n.cat]+(n.amount!=null?' · '+num(n.amount)+' ج':'')+'</span></div><div style="margin-top:6px;line-height:1.8">'+esc(n.text)+'</div></div>').join('')};
+  $('#xbk').onclick=async()=>{const out=[];for(const n of list){const o=Object.assign({},n);if(n.audio){o.audio=await new Promise(r=>{const f=new FileReader();f.onload=()=>r({type:n.audio.type,data:f.result});f.readAsDataURL(n.audio)})}out.push(o)}
+    shareFile('نسخة-مذكرة-ياسين-'+new Date().toISOString().slice(0,10)+'.json','application/json',JSON.stringify({v:1,notes:out}))};
+  $('#xrs').onclick=()=>$('#xf').click();
+  $('#xf').onchange=async e=>{try{const j=JSON.parse(await e.target.files[0].text());let c2=0;for(const o of j.notes){if(o.audio&&o.audio.data){o.audio=await (await fetch(o.audio.data)).blob()}await putNote(o);c2++}toast('اتسترجع '+num(c2)+' ملاحظة');}catch(err){toast('الملف مش صالح')}};
+}
+/* ---------- router ---------- */
+async function render(){
+  if(R.rec&&R.rec.state==='recording'&&!location.hash.startsWith('#rec')){try{await stopRec()}catch(e){}}
+  const h=(location.hash||'#home').slice(1).split('/')[0];
+  const f={home:homeScreen,rec:recScreen,review:reviewScreen,day:dayScreen,tasks:tasksScreen,set:setScreen,data:dataScreen,export:exportScreen}[h]||homeScreen;
+  document.querySelector('main').scrollTop=0;await f();
+}
+window.render=render;
+window.addEventListener('hashchange',render);
+/* ---------- demo + selftest (for visual checks only; ?demo / #selftest) ---------- */
+async function addDemo(){
+  const now=Date.now(),H=3600e3;
+  const items=[['لازم أرد على دكتور محمود بخصوص نتيجة التحليل',now-.1*H],['صرفت ٢٠٠ جنيه على بنزين',now-.6*H],['فكرة: نعمل عرض على باقة الفحص الشامل',now-1*H],['اشتريت كواشف بـ ١٥٠٠ جنيه',now-1.5*H],['عندي موعد مع مندوب الكواشف الساعة ٢ العصر',now-.3*H]];
+  for(const [t,ts] of items){const c=classify(t);await putNote({id:'d'+ts,ts,text:t,cat:c.cat,amount:c.amount,due:c.due,done:false,dur:5,audio:new Blob([new Uint8Array(3000)],{type:'audio/webm'})})}
+}
+async function selftest(){
+  const out=[];const ok=(n,v)=>out.push((v?'PASS ':'FAIL ')+n);
+  const c1=classify('صرفت ٢٠٠ جنيه على بنزين');ok('expense 200',c1.cat==='expense'&&c1.amount===200);
+  ok('task',classify('لازم أرد على فلان').cat==='task');ok('note',classify('فكرة حلوة للعرض').cat==='note');
+  const d=parseDue('عندي موعد الساعة ٢ العصر',new Date(2026,11,2,10,0));const dd=new Date(d);ok('due 14:00',dd.getHours()===14&&dd.getDate()===2);
+  const d2=parseDue('عندي كذا الساعة ٣ ونص بكرة',new Date(2026,11,2,10,0));ok('due tomorrow 15:30',new Date(d2).getHours()===15&&new Date(d2).getMinutes()===30&&new Date(d2).getDate()===3);
+  ok('hijri 2026-12-10 = 1 Rajab 1448',fH.format(new Date('2026-12-10T12:00:00Z')).includes('١ رجب ١٤٤٨'));ok('weekday Wed 2026-12-02',fW.format(new Date('2026-12-02T10:00:00Z'))==='الأربعاء');
+  const ics=makeICS({id:'x',text:'اختبار',due:Date.now()+36e5},15);ok('ics 5 alarms',(ics.match(/BEGIN:VALARM/g)||[]).length===5&&ics.includes('TRIGGER:-PT15M')&&ics.includes('TRIGGER;RELATED=START:PT30M'));
+  try{const s=await startRec();ok('mic start',s);await new Promise(r=>setTimeout(r,2500));const b=await stopRec();ok('recorded blob '+b.size+'B '+b.type,b.size>500);
+    await putNote({id:'t1',ts:Date.now(),text:'اختبار تسجيل',cat:'note',audio:b});const g=(await allNotes()).find(n=>n.id==='t1');ok('stored+read audio',g&&g.audio&&g.audio.size===b.size);await delNote('t1');ok('deleted',!(await allNotes()).find(n=>n.id==='t1'))}catch(e){ok('recording '+e,false)}
+  document.title=out.join(' | ');document.getElementById('app').innerHTML='<div class="card" dir="ltr" style="font:13px monospace;white-space:pre-wrap">'+out.join('\n')+'</div>';
+}
+(async()=>{await open();
+  if(location.search.includes('demo')&&!(await allNotes()).length)await addDemo();
+  if(location.hash==='#selftest'){await selftest();return}
+  if(!location.hash)location.hash='#home';else render();
+  if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
+</script></body></html>
